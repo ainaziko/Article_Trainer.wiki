@@ -10,9 +10,13 @@ After user starts the game, word without article appears. There are three button
 
 ![](https://sun9-57.userapi.com/c857636/v857636996/1e68b1/I-nkudTI_Jc.jpg)
 
+
+
 (If you answer correctly the article will be green, if not it is red)
 
 ![](https://sun9-30.userapi.com/c857636/v857636996/1e68bb/gJuerpEtCZo.jpg)
 
 (Seeing higher progress indicator takes time, because you will master 200 words. You should keep playing and answering correctly by learning from mistakes). Let’s make the progress bar full. Good luck!
 
+# UML diagram 
+![](https://sun9-16.userapi.com/c857724/v857724994/1ef78d/_YpesjqP-qE.jpg)
