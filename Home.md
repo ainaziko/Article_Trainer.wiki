@@ -19,4 +19,5 @@ After user starts the game, word without article appears. There are three button
 (Seeing higher progress indicator takes time, because you will master 200 words. You should keep playing and answering correctly by learning from mistakes). Let’s make the progress bar full. Good luck!
 
 # UML diagram 
-![](https://sun9-16.userapi.com/c857724/v857724994/1ef78d/_YpesjqP-qE.jpg)
+
+<img src="https://sun9-14.userapi.com/c857536/v857536895/205fa2/GUieoyL8x6E.jpg" width="500">
